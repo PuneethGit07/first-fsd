@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puneeth Automobiles | Drive Your Dream</title>
+
+    <!-- Link your CSS file -->
+    <link rel="stylesheet" href="a.css">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="logo">
+            <h1>Puneeth <span>Automobiles</span></h1>
+        </div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Find Your Perfect Ride Today</h2>
+            <p>Explore a wide range of premium new and certified pre-owned vehicles at unbeatable prices.</p>
+            <a href="inventory.html" class="btn">Browse Inventory</a>
+        </div>
+    </section>
+
+    <!-- Inventory Section -->
+    <section id="inventory" class="inventory">
+        <div class="container">
+            <h2>Featured Vehicles</h2>
+            <div class="car-grid">
+                <!-- Car Card 1 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80"
+                        alt="Sports Sedan">
+                    <div class="car-info">
+                        <h3>2025 Apex Velocity</h3>
+                        <p class="price">₹37,50,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> 19,000 km</li>
+                            <li><i class="fas fa-gas-pump"></i> Hybrid</li>
+                            <li><i class="fas fa-cog"></i> Automatic</li>
+                        </ul>
+                        <p class="car-description">A high-performance luxury sports sedan offering an exceptional blend
+                            of fuel efficiency and thrilling acceleration.</p>
+                        <button class="btn-sm" onclick="openInquiry('2025 Apex Velocity')">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Car Card 2 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80"
+                        alt="Luxury SUV">
+                    <div class="car-info">
+                        <h3>2024 Titan SUV</h3>
+                        <p class="price">₹48,50,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> 13,500 km</li>
+                            <li><i class="fas fa-gas-pump"></i> Diesel</li>
+                            <li><i class="fas fa-cog"></i> AWD</li>
+                        </ul>
+                        <p class="car-description">Built for family adventures and rugged terrains alike, featuring
+                            spacious interiors and top-tier safety ratings.</p>
+                        <button class="btn-sm" onclick="openInquiry('2024 Titan SUV')">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Car Card 3 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=600&q=80"
+                        alt="Electric Hatchback">
+                    <div class="car-info">
+                        <h3>2026 VoltPulse EV</h3>
+                        <p class="price">₹33,20,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> Brand New</li>
+                            <li><i class="fas fa-bolt"></i> Electric</li>
+                            <li><i class="fas fa-cog"></i> Automatic</li>
+                        </ul>
+                        <p class="car-description">Embrace the future of zero-emission driving with lightning-fast
+                            charging, autonomous features, and sleek aerodynamics.</p>
+                        <button class="btn-sm" onclick="openInquiry('2026 VoltPulse EV')">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Car Card 4 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=600&q=80"
+                        alt="Supercar">
+                    <div class="car-info">
+                        <h3>2025 Phantom GT Coupe</h3>
+                        <p class="price">₹99,90,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> 5,000 km</li>
+                            <li><i class="fas fa-gas-pump"></i> Petrol</li>
+                            <li><i class="fas fa-cog"></i> Dual-Clutch</li>
+                        </ul>
+                        <p class="car-description">A purebred track machine styled for the streets, boasting a
+                            twin-turbo V6 engine and a carbon-fiber body kit.</p>
+                        <button class="btn-sm" onclick="openInquiry('2025 Phantom GT Coupe')">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Car Card 5 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=600&q=80"
+                        alt="Offroad Truck">
+                    <div class="car-info">
+                        <h3>2024 Nomad Cruiser</h3>
+                        <p class="price">₹43,80,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> 24,000 km</li>
+                            <li><i class="fas fa-gas-pump"></i> Diesel</li>
+                            <li><i class="fas fa-cog"></i> 4x4 Manual</li>
+                        </ul>
+                        <p class="car-description">Conquer any landscape with heavy-duty suspension, all-terrain tires,
+                            and a high-torque towing capacity.</p>
+                        <button class="btn-sm" onclick="openInquiry('2024 Nomad Cruiser')">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Car Card 6 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80"
+                        alt="Compact City Car">
+                    <div class="car-info">
+                        <h3>2023 Metro Urban Hatch</h3>
+                        <p class="price">₹18,50,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> 35,000 km</li>
+                            <li><i class="fas fa-gas-pump"></i> Petrol</li>
+                            <li><i class="fas fa-cog"></i> CVT</li>
+                        </ul>
+                        <p class="car-description">The ultimate city commuter car designed for tight parking spaces,
+                            exceptional fuel economy, and smart tech connectivity.</p>
+                        <button class="btn-sm" onclick="openInquiry('2023 Metro Urban Hatch')">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Car Card 7 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=600&q=80"
+                        alt="Executive Sedan">
+                    <div class="car-info">
+                        <h3>2025 Sovereign Elite V8</h3>
+                        <p class="price">₹74,50,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> 8,500 km</li>
+                            <li><i class="fas fa-gas-pump"></i> Petrol</li>
+                            <li><i class="fas fa-cog"></i> 9-Speed</li>
+                        </ul>
+                        <p class="car-description">A masterclass in executive comfort, featuring hand-stitched leather
+                            seating, massage functions, and a whisper-quiet cabin.</p>
+                        <button class="btn-sm" onclick="openInquiry('2025 Sovereign Elite V8')">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Car Card 8 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=600&q=80"
+                        alt="Convertible Roadster">
+                    <div class="car-info">
+                        <h3>2026 Solaris Speedster</h3>
+                        <p class="price">₹82,00,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> Brand New</li>
+                            <li><i class="fas fa-gas-pump"></i> Petrol</li>
+                            <li><i class="fas fa-cog"></i> Sequential</li>
+                        </ul>
+                        <p class="car-description">Feel the rush of open-air freedom with a retractable hardtop,
+                            aerodynamic styling, and an exhaust note designed to turn heads.</p>
+                        <button class="btn-sm" onclick="openInquiry('2026 Solaris Speedster')">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Car Card 9 -->
+                <div class="car-card">
+                    <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=600&q=80"
+                        alt="Luxury Crossover">
+                    <div class="car-info">
+                        <h3>2025 Apex Horizon Hybrid</h3>
+                        <p class="price">₹53,00,000</p>
+                        <ul class="car-specs">
+                            <li><i class="fas fa-tachometer-alt"></i> 14,500 km</li>
+                            <li><i class="fas fa-gas-pump"></i> Hybrid</li>
+                            <li><i class="fas fa-cog"></i> e-AWD</li>
+                        </ul>
+                        <p class="car-description">The pinnacle of efficiency meets versatility, offering extended
+                            electric-only range alongside robust crossover utility.</p>
+                        <button class="btn-sm" onclick="openInquiry('2025 Apex Horizon Hybrid')">Inquire Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2>Why Choose Puneeth Automobiles?</h2>
+                <p>With over 15 years of trusted service in the automotive industry, Puneeth Automobiles delivers
+                    reliability, transparency, and the best deals on the market. From luxury sedans to rugged SUVs and
+                    futuristic EVs, we help you drive away with complete peace of mind.</p>
+                <div class="stats">
+                    <div>
+                        <h3>15+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div>
+                        <h3>5,000+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div>
+                        <h3>100%</h3>
+                        <p>Certified Vehicles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Highway Drive, Auto Nagar, City</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 321-9876</p>
+                    <p><i class="fas fa-envelope"></i> contact@puneethautomobiles.com</p>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="5" placeholder="Your Inquiry" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Puneeth Automobiles. All rights reserved.</p>
+    </footer>
+
+    <!-- Link your JS file -->
+    <script src="a.js"></script>
+</body>
+
+</html>

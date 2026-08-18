@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Puneeth Automobiles</title>
+    <!-- Link your CSS file -->
+    <link rel="stylesheet" href="a.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Additional styling specific to the services page layout */
+        .services-container {
+            padding-top: 120px;
+            padding-bottom: 60px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 2.5rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card i {
+            font-size: 3rem;
+            color: #ff4757;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            color: #333;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-price {
+            font-weight: bold;
+            color: #2ed573;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="logo">
+            <h1>Puneeth <span>Automobiles</span></h1>
+        </div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Services Section -->
+    <section class="container services-container">
+        <h2>Our Professional Services</h2>
+        <p style="text-align: center; color: #666; max-width: 600px; margin: 0 auto;">Beyond selling top-tier vehicles,
+            Puneeth Automobiles provides complete lifecycle care, ensuring your car performs at its absolute best.</p>
+
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <i class="fas fa-tools"></i>
+                <h3>Periodic Maintenance</h3>
+                <p>Comprehensive servicing including engine oil change, filter replacements, fluid top-ups, and
+                    multi-point safety inspections.</p>
+                <div class="service-price">Starting at ₹4,999</div>
+                <a href="contact.html" class="btn-sm">Book Service</a>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <i class="fas fa-car-crash"></i>
+                <h3>Dent & Paint Care</h3>
+                <p>Restore your vehicle's factory look with our state-of-the-art body shop, scratch removal, dent
+                    pulling, and premium coat painting.</p>
+                <div class="service-price">Starting at ₹2,500 per panel</div>
+                <a href="contact.html" class="btn-sm">Book Service</a>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <i class="fas fa-file-invoice-dollar"></i>
+                <h3>Easy Car Financing</h3>
+                <p>Get behind the wheel faster with our tailored loan options, low interest rates, and minimal paperwork
+                    partnered with top banks.</p>
+                <div class="service-price">Custom EMI Options</div>
+                <a href="contact.html" class="btn-sm">Enquire Now</a>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Certified Pre-Owned Check</h3>
+                <p>Every pre-owned vehicle goes through a stringent 175-point quality check to guarantee absolute
+                    safety, reliability, and performance.</p>
+                <div class="service-price">100% Verified Quality</div>
+                <a href="inventory.html" class="btn-sm">View Inventory</a>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="service-card">
+                <i class="fas fa-bolt"></i>
+                <h3>EV Diagnostic & Repair</h3>
+                <p>Specialized computer diagnostics, battery health analysis, and electrical system maintenance for all
+                    modern electric and hybrid vehicles.</p>
+                <div class="service-price">Starting at ₹1,999</div>
+                <a href="contact.html" class="btn-sm">Book Service</a>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="service-card">
+                <i class="fas fa-exchange-alt"></i>
+                <h3>Vehicle Exchange</h3>
+                <p>Upgrade your old ride seamlessly. Bring in your current vehicle for a transparent valuation and
+                    instant exchange value towards any new purchase.</p>
+                <div class="service-price">Instant Valuation</div>
+                <a href="contact.html" class="btn-sm">Get Valued</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Puneeth Automobiles. All rights reserved.</p>
+    </footer>
+
+    <!-- Link your JS file -->
+    <script src="a.js"></script>
+</body>
+
+</html>
